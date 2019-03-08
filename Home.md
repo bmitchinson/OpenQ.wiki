@@ -1,3 +1,3 @@
-## A wiki for meeting notes and spike results
+# A wiki for meeting notes and spike results
 
-* [Opening Kickoff](https://github.com/bmitchinson/OpenQ/wiki/OpeningKickoff)
+## [Opening Kickoff](https://github.com/bmitchinson/OpenQ/wiki/Opening-Kickoff)
